@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://supermercadocharly.vilanovailageltru.info/sitemap.xml
+Sitemap: https://supermercado-charly.vilanovailageltru.info/sitemap.xml

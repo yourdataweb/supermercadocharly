@@ -1,15 +1,15 @@
 # Supermercado Charly — website
 
-Static site for **Supermercado Charly**, store at Rambla de la Pau, 87A, Vilanova i la Geltrú.
+Static site for **Supermercado Charly**, a local shop at Rambla de la Pau, 87A, Vilanova i la Geltrú.
 
 Three languages, server-rendered HTML per locale, plain CSS and one small
 progressive-enhancement script. No framework, no runtime dependencies.
 
 ## Live site
 
-- **Catalan (default):** <https://supermercadocharly.vilanovailageltru.info/>
-- **Spanish:** <https://supermercadocharly.vilanovailageltru.info/es/>
-- **English:** <https://supermercadocharly.vilanovailageltru.info/en/>
+- **Catalan (default):** <https://supermercado-charly.vilanovailageltru.info/>
+- **Spanish:** <https://supermercado-charly.vilanovailageltru.info/es/>
+- **English:** <https://supermercado-charly.vilanovailageltru.info/en/>
 
 ## Page structure
 
@@ -28,12 +28,14 @@ src/locales.json           locale list, which one is default, hreflang codes
 src/i18n/{ca,es,en}.json   all copy, per locale
 scripts/build.mjs          renders the locale pages + sitemap, robots, llms.txt, manifest
 scripts/assets.mjs         app icons and the Open Graph image
+scripts/card.mjs           handover card, 10.5 x 14.5 cm @ 300 dpi
 scripts/verify.mjs         headless checks against the built output
 assets/css/styles.css      all styles, responsive from 320 px up
 assets/js/main.js          site-local behaviour
 assets/js/components.js    shared drawer, reveal, cookie and map gate (vendored)
 assets/fonts/              self-hosted Fraunces and Inter (woff2 subsets)
 assets/img/                mark, icons, hero photo, OG image
+assets/photos/handover.png handover card with a QR to the live site
 .github/workflows/         deploy to S3 on push to main
 ```
 
@@ -44,6 +46,7 @@ Requires Node 20+ and `puppeteer` for the asset scripts.
 ```bash
 node scripts/build.mjs     # render the locale pages
 node scripts/assets.mjs    # regenerate icons and og-image.jpg
+node scripts/card.mjs      # regenerate the handover card
 node scripts/verify.mjs    # headless verification of the built output
 ```
 
@@ -60,7 +63,7 @@ run `node scripts/build.mjs`, commit the regenerated HTML. Do not hand-edit the 
 
 Pushing to `main` runs `.github/workflows/deploy-aws.yml`: it builds the site, authenticates
 to AWS with OIDC (no stored keys) and uploads to
-`s3://dr-static-websites/vilanovailageltru.info/supermercadocharly/`. The subdomain is served from the
+`s3://dr-static-websites/vilanovailageltru.info/supermercado-charly/`. The subdomain is served from the
 bucket's CDN, so a deploy is live within a few minutes.
 
 ## Technical notes

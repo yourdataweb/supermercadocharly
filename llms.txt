@@ -1,6 +1,6 @@
 # Supermercado Charly
 
-> Botiga d'alimentació a Rambla de la Pau, 87A, Vilanova i la Geltrú. Supermercado Charly, amb atenció directa i telèfon de contacte.
+> Botiga d'alimentació a Rambla de la Pau, 87A, , Vilanova i la Geltrú. Supermercado Charly, amb atenció directa i telèfon de contacte.
 
 Botiga d'alimentació · Vilanova i la Geltrú.
 
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://supermercadocharly.vilanovailageltru.info/) — default
-- [Español](https://supermercadocharly.vilanovailageltru.info/es/)
-- [English](https://supermercadocharly.vilanovailageltru.info/en/)
+- [Català](https://supermercado-charly.vilanovailageltru.info/) — default
+- [Español](https://supermercado-charly.vilanovailageltru.info/es/)
+- [English](https://supermercado-charly.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://supermercadocharly.vilanovailageltru.info
-- Sitemap: https://supermercadocharly.vilanovailageltru.info/sitemap.xml
+- Home: https://supermercado-charly.vilanovailageltru.info
+- Sitemap: https://supermercado-charly.vilanovailageltru.info/sitemap.xml
